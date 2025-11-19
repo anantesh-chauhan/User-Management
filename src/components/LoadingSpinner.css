@@ -1,0 +1,141 @@
+/* LoadingSpinner Component Styles */
+.loading-spinner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.loading-spinner-icon {
+  border: 2px solid var(--border-color);
+  border-top: 2px solid var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  flex-shrink: 0;
+}
+
+.loading-spinner-text {
+  color: var(--text-secondary);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  white-space: nowrap;
+}
+
+/* Size variants */
+.loading-spinner.small .loading-spinner-icon {
+  width: clamp(1rem, 3vw, 1.25rem);
+  height: clamp(1rem, 3vw, 1.25rem);
+}
+
+.loading-spinner.medium .loading-spinner-icon {
+  width: clamp(1.5rem, 4vw, 2rem);
+  height: clamp(1.5rem, 4vw, 2rem);
+}
+
+.loading-spinner.large .loading-spinner-icon {
+  width: clamp(2rem, 6vw, 3rem);
+  height: clamp(2rem, 6vw, 3rem);
+}
+
+/* Centered variant */
+.loading-spinner.centered {
+  width: 100%;
+  min-height: clamp(4rem, 10vw, 8rem);
+  flex-direction: column;
+}
+
+/* Overlay variant */
+.loading-spinner.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(var(--background-rgb), 0.8);
+  backdrop-filter: blur(4px);
+  z-index: 9999;
+  flex-direction: column;
+}
+
+.loading-spinner.overlay .loading-spinner-icon {
+  width: clamp(2.5rem, 8vw, 4rem);
+  height: clamp(2.5rem, 8vw, 4rem);
+}
+
+.loading-spinner.overlay .loading-spinner-text {
+  font-size: clamp(1rem, 3vw, 1.125rem);
+  margin-top: clamp(1rem, 3vw, 1.5rem);
+}
+
+/* Inline variant */
+.loading-spinner.inline {
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.loading-spinner.inline .loading-spinner-icon {
+  width: 1em;
+  height: 1em;
+}
+
+/* Color variants */
+.loading-spinner.primary .loading-spinner-icon {
+  border-top-color: var(--primary-color);
+}
+
+.loading-spinner.secondary .loading-spinner-icon {
+  border-top-color: var(--text-secondary);
+}
+
+.loading-spinner.light .loading-spinner-icon {
+  border-color: rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .loading-spinner.centered {
+    min-height: clamp(3rem, 8vw, 6rem);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner-icon {
+    animation: none;
+    border-top-color: transparent;
+  }
+  
+  .loading-spinner-icon::after {
+    content: '⏳';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 70%;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .loading-spinner-icon {
+    border-width: 3px;
+  }
+}
+
+/* Dark theme adjustments */
+[data-theme="dark"] .loading-spinner.overlay {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+/* Focus styles for accessibility */
+.loading-spinner:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}

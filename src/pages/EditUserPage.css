@@ -1,0 +1,372 @@
+/* EditUserPage Component Styles */
+.edit-user-page {
+  min-height: 100vh;
+  background: var(--background-primary);
+  padding: clamp(1rem, 3vw, 1.5rem) 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-user-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-user-header {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 1.5rem);
+  margin-bottom: clamp(1.5rem, 4vw, 2rem);
+  flex-wrap: wrap;
+}
+
+.edit-user-back-button {
+  padding: clamp(0.5rem, 1.5vw, 0.625rem) clamp(0.75rem, 2vw, 1rem);
+  background: var(--background-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  white-space: nowrap;
+  min-height: clamp(2rem, 5vw, 2.5rem);
+}
+
+.edit-user-back-button:hover {
+  background: var(--background-tertiary);
+}
+
+.edit-user-title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  word-wrap: break-word;
+}
+
+.edit-user-user-info {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 1.5vw, 0.75rem);
+  margin-left: auto;
+}
+
+.edit-user-avatar {
+  width: clamp(2rem, 5vw, 2.5rem);
+  height: clamp(2rem, 5vw, 2.5rem);
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(0.75rem, 2vw, 1rem);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.edit-user-name {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  color: var(--text-secondary);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.edit-user-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+}
+
+.edit-user-card {
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  width: 100%;
+}
+
+.edit-user-hero {
+  text-align: center;
+  margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.edit-user-icon {
+  width: clamp(3rem, 8vw, 4rem);
+  height: clamp(3rem, 8vw, 4rem);
+  background: var(--warning-color, #f59e0b);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto clamp(1rem, 3vw, 1.5rem) auto;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--text-light);
+}
+
+.edit-user-hero-title {
+  font-size: clamp(1.25rem, 3.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem) 0;
+}
+
+.edit-user-hero-subtitle {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.edit-user-form-container {
+  position: relative;
+}
+
+.edit-user-success {
+  text-align: center;
+  padding: clamp(2rem, 6vw, 3rem);
+}
+
+.edit-user-success-icon {
+  width: clamp(3rem, 8vw, 4rem);
+  height: clamp(3rem, 8vw, 4rem);
+  background: var(--success-color, #10b981);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto clamp(1rem, 3vw, 1.5rem) auto;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--text-light);
+}
+
+.edit-user-success-title {
+  font-size: clamp(1.25rem, 3.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem) 0;
+}
+
+.edit-user-success-message {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  color: var(--text-secondary);
+  margin: 0 0 clamp(1.5rem, 4vw, 2rem) 0;
+  line-height: 1.4;
+}
+
+.edit-user-success-actions {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 1rem);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.edit-user-success-button {
+  padding: clamp(0.625rem, 1.5vw, 0.75rem) clamp(1rem, 3vw, 1.5rem);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: clamp(2.5rem, 6vw, 3rem);
+  white-space: nowrap;
+}
+
+.edit-user-success-button.primary {
+  background: var(--primary-color);
+  color: var(--text-light);
+}
+
+.edit-user-success-button.primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.edit-user-success-button.secondary {
+  background: var(--background-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.edit-user-success-button.secondary:hover {
+  background: var(--background-tertiary);
+}
+
+.edit-user-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.edit-user-error {
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.edit-user-not-found {
+  text-align: center;
+  padding: clamp(2rem, 6vw, 4rem);
+}
+
+.edit-user-not-found-icon {
+  font-size: clamp(3rem, 8vw, 4rem);
+  color: var(--text-tertiary);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.edit-user-not-found-title {
+  font-size: clamp(1.25rem, 3.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem) 0;
+}
+
+.edit-user-not-found-message {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  color: var(--text-secondary);
+  margin: 0 0 clamp(1.5rem, 4vw, 2rem) 0;
+  line-height: 1.4;
+}
+
+/* Form overlay for loading state */
+.edit-user-form-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(var(--background-rgb), 0.8);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius-md);
+  z-index: 10;
+}
+
+/* Changes indicator */
+.edit-user-changes {
+  background: var(--warning-background, rgba(245, 158, 11, 0.1));
+  border: 1px solid var(--warning-color, #f59e0b);
+  border-radius: var(--border-radius-sm);
+  padding: clamp(0.75rem, 2vw, 1rem);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+  display: flex;
+  align-items: center;
+  gap: clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.edit-user-changes-icon {
+  color: var(--warning-color, #d97706);
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  flex-shrink: 0;
+}
+
+.edit-user-changes-text {
+  color: var(--warning-color, #d97706);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  margin: 0;
+  flex: 1;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  .edit-user-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(0.75rem, 2vw, 1rem);
+  }
+  
+  .edit-user-title {
+    text-align: center;
+  }
+  
+  .edit-user-user-info {
+    justify-content: center;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .edit-user-success-actions {
+    flex-direction: column;
+  }
+  
+  .edit-user-success-button {
+    width: 100%;
+  }
+  
+  .edit-user-user-info {
+    flex-direction: column;
+    text-align: center;
+    gap: clamp(0.25rem, 1vw, 0.5rem);
+  }
+}
+
+/* Focus visible for better accessibility */
+.edit-user-back-button:focus-visible,
+.edit-user-success-button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .edit-user-card,
+  .edit-user-changes {
+    border-width: 2px;
+  }
+  
+  .edit-user-back-button {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .edit-user-back-button,
+  .edit-user-success-button {
+    transition: none;
+  }
+  
+  .edit-user-success-button:hover {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .edit-user-header,
+  .edit-user-success-actions {
+    display: none;
+  }
+  
+  .edit-user-card {
+    box-shadow: none;
+    border: 1px solid #000;
+  }
+}

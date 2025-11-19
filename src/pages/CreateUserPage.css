@@ -1,0 +1,329 @@
+/* CreateUserPage Component Styles */
+.create-user-page {
+  min-height: 100vh;
+  background: var(--background-primary);
+  padding: clamp(1rem, 3vw, 1.5rem) 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.create-user-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 3vw, 1.5rem);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.create-user-header {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 1.5rem);
+  margin-bottom: clamp(1.5rem, 4vw, 2rem);
+  flex-wrap: wrap;
+}
+
+.create-user-back-button {
+  padding: clamp(0.5rem, 1.5vw, 0.625rem) clamp(0.75rem, 2vw, 1rem);
+  background: var(--background-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  white-space: nowrap;
+  min-height: clamp(2rem, 5vw, 2.5rem);
+}
+
+.create-user-back-button:hover {
+  background: var(--background-tertiary);
+}
+
+.create-user-title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+.create-user-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+}
+
+.create-user-card {
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  width: 100%;
+}
+
+.create-user-hero {
+  text-align: center;
+  margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.create-user-icon {
+  width: clamp(3rem, 8vw, 4rem);
+  height: clamp(3rem, 8vw, 4rem);
+  background: var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto clamp(1rem, 3vw, 1.5rem) auto;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--text-light);
+}
+
+.create-user-hero-title {
+  font-size: clamp(1.25rem, 3.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem) 0;
+}
+
+.create-user-hero-subtitle {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.create-user-form-container {
+  position: relative;
+}
+
+.create-user-success {
+  text-align: center;
+  padding: clamp(2rem, 6vw, 3rem);
+}
+
+.create-user-success-icon {
+  width: clamp(3rem, 8vw, 4rem);
+  height: clamp(3rem, 8vw, 4rem);
+  background: var(--success-color, #10b981);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto clamp(1rem, 3vw, 1.5rem) auto;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--text-light);
+}
+
+.create-user-success-title {
+  font-size: clamp(1.25rem, 3.5vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(0.5rem, 1.5vw, 0.75rem) 0;
+}
+
+.create-user-success-message {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  color: var(--text-secondary);
+  margin: 0 0 clamp(1.5rem, 4vw, 2rem) 0;
+  line-height: 1.4;
+}
+
+.create-user-success-actions {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 1rem);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.create-user-success-button {
+  padding: clamp(0.625rem, 1.5vw, 0.75rem) clamp(1rem, 3vw, 1.5rem);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: clamp(2.5rem, 6vw, 3rem);
+  white-space: nowrap;
+}
+
+.create-user-success-button.primary {
+  background: var(--primary-color);
+  color: var(--text-light);
+}
+
+.create-user-success-button.primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.create-user-success-button.secondary {
+  background: var(--background-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.create-user-success-button.secondary:hover {
+  background: var(--background-tertiary);
+}
+
+.create-user-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.create-user-error {
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+/* Form overlay for loading state */
+.create-user-form-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(var(--background-rgb), 0.8);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius-md);
+  z-index: 10;
+}
+
+/* Progress indicator */
+.create-user-progress {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.5rem, 1.5vw, 0.75rem);
+  margin-bottom: clamp(1rem, 3vw, 1.5rem);
+}
+
+.create-user-progress-step {
+  width: clamp(1.5rem, 4vw, 2rem);
+  height: clamp(1.5rem, 4vw, 2rem);
+  border-radius: 50%;
+  background: var(--background-secondary);
+  border: 2px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(0.75rem, 2vw, 0.875rem);
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+}
+
+.create-user-progress-step.active {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+.create-user-progress-step.completed {
+  background: var(--success-color, #10b981);
+  border-color: var(--success-color, #10b981);
+  color: var(--text-light);
+}
+
+.create-user-progress-line {
+  width: clamp(1rem, 3vw, 2rem);
+  height: 2px;
+  background: var(--border-color);
+  transition: var(--transition-fast);
+}
+
+.create-user-progress-line.completed {
+  background: var(--success-color, #10b981);
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  .create-user-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: clamp(0.75rem, 2vw, 1rem);
+  }
+  
+  .create-user-title {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .create-user-success-actions {
+    flex-direction: column;
+  }
+  
+  .create-user-success-button {
+    width: 100%;
+  }
+}
+
+/* Focus visible for better accessibility */
+.create-user-back-button:focus-visible,
+.create-user-success-button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .create-user-card {
+    border-width: 2px;
+  }
+  
+  .create-user-back-button,
+  .create-user-progress-step {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .create-user-back-button,
+  .create-user-success-button,
+  .create-user-progress-step,
+  .create-user-progress-line {
+    transition: none;
+  }
+  
+  .create-user-success-button:hover {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .create-user-header,
+  .create-user-success-actions {
+    display: none;
+  }
+  
+  .create-user-card {
+    box-shadow: none;
+    border: 1px solid #000;
+  }
+}

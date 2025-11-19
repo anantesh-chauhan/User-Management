@@ -1,0 +1,381 @@
+/* UserForm Component Styles */
+.user-form {
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: clamp(1.5rem, 4vw, 2rem);
+  box-shadow: var(--shadow-sm);
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.user-form-title {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(1rem, 3vw, 1.5rem) 0;
+  text-align: center;
+}
+
+.user-form-grid {
+  display: grid;
+  gap: clamp(1rem, 3vw, 1.25rem);
+  grid-template-columns: 1fr;
+}
+
+.user-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.25rem, 1vw, 0.5rem);
+}
+
+.user-form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1rem, 3vw, 1.25rem);
+}
+
+.user-form-label {
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: clamp(0.25rem, 1vw, 0.5rem);
+}
+
+.user-form-label.required::after {
+  content: " *";
+  color: var(--error-color);
+}
+
+.user-form-input {
+  width: 100%;
+  padding: clamp(0.75rem, 2vw, 0.875rem);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  background: var(--input-background);
+  color: var(--text-primary);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  transition: var(--transition-fast);
+  box-sizing: border-box;
+}
+
+.user-form-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.1);
+  background: var(--input-focus, var(--input-background));
+}
+
+.user-form-input:disabled {
+  background: var(--background-tertiary);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.user-form-input.error {
+  border-color: var(--error-color);
+  background: var(--error-bg, rgba(239, 68, 68, 0.05));
+}
+
+.user-form-input.error:focus {
+  box-shadow: 0 0 0 3px rgba(var(--error-rgb), 0.1);
+  background: var(--error-bg, rgba(239, 68, 68, 0.05));
+}
+
+.user-form-textarea {
+  min-height: clamp(4rem, 10vw, 6rem);
+  resize: vertical;
+  font-family: inherit;
+}
+
+.user-form-error {
+  color: var(--error-color);
+  font-size: clamp(0.75rem, 2vw, 0.8125rem);
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.user-form-section {
+  background: var(--background-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  margin-bottom: clamp(1rem, 3vw, 1.25rem);
+}
+
+.user-form-section-title {
+  font-size: clamp(1rem, 2.5vw, 1.125rem);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 clamp(0.75rem, 2vw, 1rem) 0;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: clamp(0.5rem, 1.5vw, 0.75rem);
+}
+
+.user-form-actions {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 1rem);
+  margin-top: clamp(1.5rem, 4vw, 2rem);
+  padding-top: clamp(1rem, 3vw, 1.5rem);
+  border-top: 1px solid var(--border-color);
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.user-form-button {
+  padding: clamp(0.75rem, 2vw, 0.875rem) clamp(1.5rem, 4vw, 2rem);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.25rem, 1vw, 0.5rem);
+  min-height: clamp(2.5rem, 6vw, 3rem);
+  white-space: nowrap;
+  flex: 1;
+  max-width: 200px;
+}
+
+.user-form-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.user-form-button.primary {
+  background: var(--primary-color);
+  color: var(--text-light);
+  border: 1px solid var(--primary-color);
+}
+
+.user-form-button.primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(var(--primary-rgb), 0.2);
+}
+
+.user-form-button.secondary {
+  background: var(--secondary-color);
+  color: var(--text-light);
+  border: 1px solid var(--secondary-color);
+}
+
+.user-form-button.secondary:hover:not(:disabled) {
+  background: var(--secondary-hover);
+  border-color: var(--secondary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(var(--secondary-rgb), 0.2);
+}
+
+.user-form-actions {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 1rem);
+  margin-top: clamp(1.5rem, 4vw, 2rem);
+  justify-content: center;
+}
+
+.user-form-button {
+  padding: clamp(0.75rem, 2vw, 0.875rem) clamp(1.5rem, 4vw, 2rem);
+  border: none;
+  border-radius: var(--border-radius-sm);
+  font-size: clamp(0.875rem, 2.2vw, 0.9375rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: clamp(6rem, 15vw, 8rem);
+  min-height: clamp(2.5rem, 6vw, 3rem);
+  white-space: nowrap;
+}
+
+.user-form-button.primary {
+  background: var(--primary-color);
+  color: var(--text-light);
+}
+
+.user-form-button.primary:hover:not(:disabled) {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.user-form-button.secondary {
+  background: var(--background-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.user-form-button.secondary:hover:not(:disabled) {
+  background: var(--background-tertiary);
+}
+
+.user-form-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.user-form-button.loading {
+  position: relative;
+  color: transparent;
+}
+
+.user-form-button.loading::after {
+  content: '';
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  color: inherit;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.user-form-loading {
+  position: relative;
+  overflow: hidden;
+}
+
+.user-form-loading::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+  animation: loading-sweep 1.5s infinite;
+  z-index: 1;
+}
+
+@keyframes loading-sweep {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.user-form-spinner {
+  width: clamp(1rem, 2.5vw, 1.25rem);
+  height: clamp(1rem, 2.5vw, 1.25rem);
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  flex-shrink: 0;
+}
+
+/* Focus management */
+.user-form-input:focus,
+.user-form-textarea:focus,
+.user-form-button:focus {
+  outline: none;
+}
+
+.user-form-input:focus-visible,
+.user-form-textarea:focus-visible,
+.user-form-button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+@media (min-width: 576px) {
+  .user-form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .user-form-actions {
+    justify-content: flex-end;
+  }
+}
+
+@media (min-width: 768px) {
+  .user-form {
+    padding: clamp(2rem, 5vw, 2.5rem);
+  }
+  
+  .user-form-grid {
+    gap: clamp(1.25rem, 3vw, 1.5rem);
+  }
+}
+
+@media (max-width: 575px) {
+  .user-form-actions {
+    flex-direction: column;
+  }
+  
+  .user-form-button {
+    width: 100%;
+  }
+}
+
+/* Focus visible for better accessibility */
+.user-form-input:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.user-form-button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .user-form-input {
+    border-width: 2px;
+  }
+  
+  .user-form-button {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .user-form-input,
+  .user-form-button {
+    transition: none;
+  }
+  
+  .user-form-button:hover {
+    transform: none;
+  }
+  
+  .user-form-button.loading::after {
+    animation: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .user-form-actions {
+    display: none;
+  }
+  
+  .user-form {
+    box-shadow: none;
+    border: 1px solid #000;
+  }
+}
